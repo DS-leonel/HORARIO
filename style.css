@@ -1,0 +1,84 @@
+body {
+    font-family: "Segoe UI", Calibri, Arial, sans-serif; 
+    background: #f4f4f9;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;  
+    box-shadow: none;        
+}
+
+h2, h3 {
+    text-align: center;
+    margin: 5px 0;
+    font-weight: bold;
+    font-size: 20px;      
+    text-transform: uppercase;
+}
+
+p {
+    text-align: center;
+    margin: 5px 0;
+    font-size: 15px;    
+    font-weight: normal;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 8px;           
+    font-size: 11px;        
+    line-height: 1.2;       
+    vertical-align: top;    
+}
+
+th {
+    background: #f8f8f8;
+    text-align: center;
+    font-weight: bold;
+    font-size: 12px; 
+    vertical-align: middle; 
+}
+
+td {
+    text-align: left;
+    font-weight: normal;
+}
+
+table td:first-child {
+    width: 150px;      
+    text-align: left;
+    font-weight: normal;
+    padding-left: 5px;
+    vertical-align: top;
+}
+
+table td:nth-child(3),
+table th:nth-child(3) {
+    width: 152px; 
+}
+
+td strong {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 2px;
+}
+
+.gris { background: #eaeaea; }
+.celeste { background: #86bad4; }
+.amarillo { background: #eddd85; }
+.morado { background: #660766; }
